@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Chat en temps réel</title>
+
+        <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+        <script defer src="chat.js"></script>
+
+        <style>
+    body { font-family: Arial; margin: 40px; }
+    #messages { border: 1px solid #ccc; height: 300px; overflow-y: auto; padding: 10px; }
+    input { width: 80%; }
+  </style>
+    </head>
+
+    <body>
+        <h2>Chat NestJS</h2>
+        <div id="messages"></div>
+        <input id="msg" placeholder="Votre message" />
+        <button onclick="send()">Envoyer</button>
+    </body>
+</html>
